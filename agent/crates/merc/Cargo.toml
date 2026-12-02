@@ -1,0 +1,33 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+[package]
+name = "merc"
+description = "The Merc agent binary: loads config, wires dependencies, runs the tick loop and the heartbeat job."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+merc-domain.workspace = true
+# The `fake` features serve `--demo` and `--fake-models`.
+merc-chain = { workspace = true, features = ["fake"] }
+merc-store.workspace = true
+merc-models = { workspace = true, features = ["fake"] }
+merc-tools.workspace = true
+merc-graph.workspace = true
+merc-api.workspace = true
+alloy.workspace = true
+axum.workspace = true
+tokio.workspace = true
+clap.workspace = true
+dotenvy.workspace = true
+anyhow.workspace = true
+tracing.workspace = true
+tracing-subscriber.workspace = true
+serde_json.workspace = true
+sha2.workspace = true
+chrono.workspace = true

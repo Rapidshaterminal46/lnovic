@@ -1,0 +1,34 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+[package]
+name = "merc-chain"
+description = "Hedera clients: hiero-sdk (HCS, schedules, HTS), alloy vault bindings, mirror node REST and gRPC."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+merc-domain.workspace = true
+alloy.workspace = true
+hiero-sdk.workspace = true
+erc8004.workspace = true
+reqwest.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+tokio.workspace = true
+thiserror.workspace = true
+tracing.workspace = true
+chrono.workspace = true
+time.workspace = true
+sha2.workspace = true
+
+[dev-dependencies]
+axum.workspace = true
+
+[features]
+# FakeChain for tests in this and other crates.
+fake = []
